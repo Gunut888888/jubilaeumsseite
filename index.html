@@ -1,0 +1,28 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jubiläums-Webseite V16</title><link rel="stylesheet" href="style.css"></head><body>
+<header id="titlePage" class="hero"><nav><b contenteditable="true" data-k="brand">10 Jahre Wir</b><span><label class="btn edit-only">Titelbild setzen<input id="heroImage" type="file" accept="image/*" hidden></label><button id="editBtn" class="btn">Bearbeiten: Aus</button></span></nav><div><p contenteditable="true" data-k="sub">Für meine wundervolle Frau</p><h1 contenteditable="true" data-k="title">Willkommen zu unserer kleinen Zeitreise</h1><p contenteditable="true" data-k="lead">Heute feiern wir 10 Jahre voller Liebe, Mut, Wachstum und gemeinsamer Abenteuer.</p></div></header>
+<main>
+<section class="card edit-only"><h2>🎨 Design</h2><div class="grid4"><label>Primär<input id="accent" type="color" value="#48b8ad"></label><label>Hintergrund<input id="bg" type="color" value="#effcf9"></label><label>Text<input id="text" type="color" value="#183634"></label><label>Titelgröße<input id="hsize" type="range" min="28" max="72" value="48"></label></div></section>
+<section class="card welcome"><label class="btn edit-only">Hintergrund Willkommen<input id="welcomeImage" type="file" accept="image/*" hidden></label><h2 contenteditable="true" data-k="welcomeTitle">Mein Willkommenstext für dich</h2><p contenteditable="true" data-k="welcomeText">Vor 10 Jahren hat unsere Reise begonnen – mit einem Kennenlernen, das unser Leben verändert hat. Aus ersten Gesprächen wurden gemeinsame Pläne, aus zwei Wegen wurde ein gemeinsamer.</p></section>
+<section class="card no-print"><div class="head"><h2>Unsere Reise</h2><button id="addMile" class="btn primary edit-only">＋ Meilenstein</button></div><div id="milestones" class="cards3"></div></section>
+<section class="card no-print"><div class="head"><div><h2>Unsere schönsten Momente</h2><p class="hint edit-only">Füge hier Hochzeitsbilder, Familienmomente und Lieblingsfotos ein.</p></div><button id="addMoment" class="btn primary edit-only">＋ Bild</button></div><div id="moments" class="cards3"></div></section>
+<section id="event" class="card"><h2 contenteditable="true" data-k="eventTitle">Dein Wunsch-Wochenende</h2><div class="planner"><div class="box no-print"><h3>1. Dauer & Wochenende</h3><label><input name="dur" type="radio" value="3" checked> 3 Tage / 2 Nächte</label><label><input name="dur" type="radio" value="2"> 2 Tage / 1 Nacht</label>
+<label>
+    Wochenende
+    <select id="weekend">
+<option value="02-04.10.2026">02–04.10.2026</option><option value="09-11.10.2026">09–11.10.2026</option><option value="16-18.10.2026">16–18.10.2026</option><option value="23-25.10.2026">23–25.10.2026</option><option value="30-31.10.2026">30–31.10.2026</option>
+</select>
+</label>
+</div><div class="box no-print"><h3>2. Wunschprogramm</h3><b>Thermalbad</b><label><input class="thermal" type="checkbox" value="Entspannungslandschaft" checked> Entspannungslandschaft</label><label><input class="thermal" type="checkbox" value="Rutschenwelt"> Rutschenwelt</label><label><input class="thermal" type="checkbox" value="Saunalandschaft"> Saunalandschaft</label><b>Restaurant</b><label><input id="dinnerOn" type="checkbox" checked> Restaurant einplanen</label><select id="restaurant"></select><input id="restaurantOther" class="free" placeholder="Sonstiges Restaurant"><div class="when" id="restaurantWhen"><span>Abend:</span><label><input name="rday" type="radio" value="Freitag"> Freitag</label>
+<label class="day-row">
+    <input name="rday" type="radio" value="Samstag" checked>
+    Samstag
+    <span class="tip">(Tipp von Gerry)</span>
+</label>
+</div><b>Kino</b><label><input id="cinemaOn" type="checkbox"> Kino einplanen</label><select id="movie"></select><input id="movieOther" class="free" placeholder="Sonstiger Film"><div class="when" id="movieWhen"><span>Abend:</span>
+<label class="day-row">
+    <input name="kday" type="radio" value="Freitag" checked>
+    Freitag
+    <span class="tip">(Tipp von Gerry)</span>
+</label>
+<label><input name="kday" type="radio" value="Samstag"> Samstag</label></div><p id="hint" class="hint"></p></div><div class="box result"><h3>So sieht unser Plan aus</h3><div id="plan"></div><button id="printBtn" class="btn no-print">Plan als PDF exportieren</button></div></div><div class="head"><h2>Locations</h2><button id="addLocation" class="btn primary edit-only">＋ Location hinzufügen</button></div><p class="hint edit-only">Im Bearbeitungsmodus kannst du Bild, Icon, Kategorie, Name, Maps-Titel/URL und Zusatzlink pflegen.</p><div id="locations" class="cards2"></div></section>
+</main><footer class="no-print"><button id="reset" class="btn">Änderungen zurücksetzen</button></footer><script src="script.js"></script></body></html>

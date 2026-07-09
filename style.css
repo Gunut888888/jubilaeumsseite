@@ -1,0 +1,82 @@
+ :root{--accent:#48b8ad;--bg:#effcf9;--text:#183634;--dark:#174b47;--light:#d7fbf6;--h:48px}*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.55}body:not(.editing) .edit-only{display:none!important}.hero{min-height:78vh;color:white;background:linear-gradient(rgba(23,75,71,.38),rgba(23,75,71,.46)),url('images/hero.jpg');background-size:cover;background-position:center;display:flex;flex-direction:column;border-radius:0 0 42px 42px}.hero nav{display:flex;justify-content:space-between;gap:12px;padding:24px 6vw}.hero>div{margin:auto;padding:40px 7vw;max-width:900px}.hero h1{font-size:clamp(2.4rem,7vw,var(--h));line-height:.95}.btn{border:0;border-radius:999px;padding:10px 15px;font-weight:700;cursor:pointer;background:var(--light);color:var(--dark);text-decoration:none}.primary{background:var(--accent);color:#fff}main{width:min(1180px,92vw);margin:40px auto}.card,.box{background:#fff;border-radius:26px;box-shadow:0 18px 50px rgba(23,75,71,.12);padding:clamp(20px,4vw,42px);margin:26px 0}.welcome{background-size:cover;background-position:center}.head{display:flex;justify-content:space-between;gap:14px;align-items:center}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.grid4 label{background:#f2fffc;border-radius:16px;padding:12px}.grid4 input{width:100%;height:38px}.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.tile,.location{background:#f2fffc;border-radius:22px;padding:18px;position:relative}.tile img,.location-img{width:100%;height:170px;border-radius:18px;object-fit:cover;background:linear-gradient(135deg,var(--light),#fff);display:grid;place-items:center;font-size:3rem;margin-bottom:14px;border:1px dashed #8adbd2;background-size:cover;background-position:center}.planner{display:grid;grid-template-columns:.9fr 1.25fr 1.45fr;gap:18px}.box select,.box input[type=text],.edit-input,textarea{width:100%;padding:10px;border-radius:14px;border:1px solid #a8e8e0;background:#fff;margin:5px 0 12px}.free{display:none}.when{background:#fff;border-radius:16px;padding:10px;margin:8px 0 16px}.when span,.when label{display:block;text-align:left;margin:6px 0}.result{background:var(--dark);color:#fff}.day{background:rgba(255,255,255,.1);border-radius:16px;padding:14px;margin:10px 0}.day h4{color:var(--light);margin:0 0 8px}.duration{color:var(--light);font-weight:700;font-size:.9rem}.loc-title{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:800;color:var(--dark);margin:8px 0 12px}.loc-emoji{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--light);font-size:1.5rem}.link-label{font-size:.84rem;color:#5c7774;font-weight:800;text-transform:uppercase;letter-spacing:.04em;margin:10px 0 2px}.link-row a{font-weight:800;color:var(--dark);text-decoration:underline;display:inline-flex;margin:4px 12px 0 0}.icon-details{border:1px solid #a8e8e0;border-radius:14px;background:#fff;padding:9px;margin:6px 0 12px}.icon-details summary{cursor:pointer;font-weight:800}.icon-picker{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:8px}.icon-picker button{border:1px solid #a8e8e0;background:#fff;border-radius:12px;padding:8px;font-size:1.35rem}.icon-picker button.active{background:var(--light);outline:2px solid var(--accent)}.actions{display:flex;gap:8px;flex-wrap:wrap}.x{position:absolute;top:12px;left:12px}.upload{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.92)}.num{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--accent);color:white;font-weight:800}body.editing .read{display:none!important}body:not(.editing) .edit{display:none!important}.hint{color:#5c7774;font-size:.92rem}.tip{color:#5c7774}@media(max-width:900px){.planner,.cards2,.cards3,.grid4{grid-template-columns:1fr}.head{flex-direction:column;align-items:flex-start}}@media print{@page{size:A4;margin:12mm}.no-print,.edit-only,footer,.welcome,.cards3,.hero nav,.box:nth-child(1),.box:nth-child(2){display:none!important}body{background:white}main{width:100%;margin:0}.hero{display:flex!important;min-height:100vh;border-radius:0;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}.hero>div{margin:auto;text-align:center}.planner{display:block}.card{box-shadow:none;margin:0;padding:0}.result{-webkit-print-color-adjust:exact;print-color-adjust:exact}.location.pdf-hide{display:none!important}.cards2{grid-template-columns:repeat(2,1fr)}}
+/* V14: korrekte Link-Darstellung */
+.location-links{margin-top:10px;display:grid;gap:10px}
+.location-link-block{display:block}
+.location-link-block .link-label{display:block;margin-bottom:2px}
+.location-link-block a{font-weight:800;color:var(--dark);text-decoration:underline;word-break:break-word}
+body:not(.editing) .raw-url{display:none!important}
+
+/* V15: Live-Datenbindung für Links */
+.location-links{margin-top:10px;display:grid;gap:12px}
+.location-link-block{display:block}
+.location-link-block .link-label{display:block;margin-bottom:2px}
+.location-link-block a{font-weight:800;color:var(--dark);text-decoration:underline;word-break:break-word}
+.location-link-block.empty{display:none!important}
+
+
+/* V16: Einheitliche Bildverwaltung */
+.image-tools, .bg-tools{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.image-tools .btn,.bg-tools .btn{font-size:.85rem;padding:8px 12px}
+body:not(.editing) .image-tools, body:not(.editing) .bg-tools{display:none!important}
+.img-status{font-size:.82rem;color:#5c7774;margin-top:4px}
+.location-img.has-img,.tile img,.hero,.welcome{background-size:cover;background-position:center}
+.image-note{font-size:.82rem;color:#5c7774;margin-top:6px}
+body:not(.editing) [contenteditable]{
+  pointer-events:none;
+  user-select:text;
+}
+.box.no-print label{
+    display:block;
+    margin-bottom:8px;
+}
+
+.box.no-print b{
+    display:block;
+    margin-top:12px;
+    margin-bottom:8px;
+}
+
+.day-row{
+    display:flex !important;
+    align-items:center;
+    gap:8px;
+}
+
+.day-row .tip{
+    color:#5c7774;
+    font-size:.9rem;
+    font-style:italic;
+}
+/* Mobile Ansicht */
+@media (max-width: 900px) {
+
+    .grid{
+        display:flex;
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .grid > *{
+        width:100%;
+        max-width:none;
+    }
+
+    .box{
+        width:100%;
+    }
+
+    .plan{
+        width:100%;
+    }
+
+    select,
+    button{
+        width:100%;
+    }
+
+    h1{
+        font-size:1.8rem;
+    }
+}
+
+
